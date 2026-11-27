@@ -20,3 +20,6 @@ st.plotly_chart(fig1, use_container_width=True)
 fig2 = px.pie(filtro, values = "Cumulative_deaths", names = "Country",
               title = "Mortes Acumuladas")
 fig2.show()
+
+st.plotly_chart(fig2, use_container_width=True)
+
