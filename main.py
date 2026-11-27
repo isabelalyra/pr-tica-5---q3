@@ -16,3 +16,7 @@ fig1.update_layout(xaxis_title = 'Data', yaxis_title='Número de casos')
 fig1.show()
 
 st.plotly_chart(fig1, use_container_width=True)
+
+fig2 = px.pie(filtro, values = "Cumulative_deaths", names = "Country",
+              title = "Mortes Acumuladas")
+fig2.show()
